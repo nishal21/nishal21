@@ -1,6 +1,6 @@
 # Contribution song
 
-1:13 · 140 BPM · A minor · 1070 contributions from Dec 7, 2025 to Dec 9, 2026
+1:13 · 140 BPM · A minor · 1070 contributions from Dec 7, 2025 to Dec 10, 2026
 
 A finished take sings it, with lyrics written from my GitHub contribution calendar. The player spins the year's weeks under it and shows the numbers as they are tonight.
 
