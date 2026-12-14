@@ -18,26 +18,26 @@ now it plays here every single day
 <sub>[0:24](https://nishal21.github.io/nishal21/player/?song=visitor&t=24)</sub>  
 
 I was painting a picture  
-<sub>lyric: @nishal21 · [0:30](https://nishal21.github.io/nishal21/player/?song=visitor&t=30)</sub>  
+<sub>lyric: @nishal21 · [0:31](https://nishal21.github.io/nishal21/player/?song=visitor&t=31)</sub>  
 
 ## Chorus
 
 One note at a time  
-<sub>[0:33](https://nishal21.github.io/nishal21/player/?song=visitor&t=33)</sub>  
+<sub>[0:35](https://nishal21.github.io/nishal21/player/?song=visitor&t=35)</sub>  
 
 from people passing through  
-<sub>[0:38](https://nishal21.github.io/nishal21/player/?song=visitor&t=38)</sub>  
+<sub>[0:41](https://nishal21.github.io/nishal21/player/?song=visitor&t=41)</sub>  
 
 a name beside a line  
-<sub>[0:43](https://nishal21.github.io/nishal21/player/?song=visitor&t=43)</sub>  
+<sub>[0:45](https://nishal21.github.io/nishal21/player/?song=visitor&t=45)</sub>  
 
 and part of it is you  
-<sub>[0:48](https://nishal21.github.io/nishal21/player/?song=visitor&t=48)</sub>  
+<sub>[0:50](https://nishal21.github.io/nishal21/player/?song=visitor&t=50)</sub>  
 
 ## Outro
 
 Leave yours and the song gets one beat longer  
-<sub>[0:58](https://nishal21.github.io/nishal21/player/?song=visitor&t=58)</sub>  
+<sub>[0:55](https://nishal21.github.io/nishal21/player/?song=visitor&t=55)</sub>  
 
 ## Credits
 
