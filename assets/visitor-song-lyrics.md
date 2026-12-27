@@ -6,38 +6,38 @@ A song made by people who visit this profile. Base lyrics by Nishal K. Every oth
 ## Verse
 
 Someone stopped by late on a quiet night  
-<sub>[0:08](https://nishal21.github.io/nishal21/player/?song=visitor&t=8)</sub>  
-
-left a single note and went on their way  
-<sub>[0:13](https://nishal21.github.io/nishal21/player/?song=visitor&t=13)</sub>  
-
-I never got their name until the credits  
 <sub>[0:18](https://nishal21.github.io/nishal21/player/?song=visitor&t=18)</sub>  
 
+left a single note and went on their way  
+<sub>[0:22](https://nishal21.github.io/nishal21/player/?song=visitor&t=22)</sub>  
+
+I never got their name until the credits  
+<sub>[0:27](https://nishal21.github.io/nishal21/player/?song=visitor&t=27)</sub>  
+
 now it plays here every single day  
-<sub>[0:23](https://nishal21.github.io/nishal21/player/?song=visitor&t=23)</sub>  
+<sub>[0:32](https://nishal21.github.io/nishal21/player/?song=visitor&t=32)</sub>  
 
 I was painting a picture  
-<sub>lyric: @nishal21 · [0:27](https://nishal21.github.io/nishal21/player/?song=visitor&t=27)</sub>  
+<sub>lyric: @nishal21 · [0:37](https://nishal21.github.io/nishal21/player/?song=visitor&t=37)</sub>  
 
 ## Chorus
 
 One note at a time  
-<sub>[0:30](https://nishal21.github.io/nishal21/player/?song=visitor&t=30)</sub>  
+<sub>[0:40](https://nishal21.github.io/nishal21/player/?song=visitor&t=40)</sub>  
 
 from people passing through  
-<sub>[0:34](https://nishal21.github.io/nishal21/player/?song=visitor&t=34)</sub>  
+<sub>[0:46](https://nishal21.github.io/nishal21/player/?song=visitor&t=46)</sub>  
 
 a name beside a line  
-<sub>[0:39](https://nishal21.github.io/nishal21/player/?song=visitor&t=39)</sub>  
+<sub>[0:50](https://nishal21.github.io/nishal21/player/?song=visitor&t=50)</sub>  
 
 and part of it is you  
-<sub>[0:45](https://nishal21.github.io/nishal21/player/?song=visitor&t=45)</sub>  
+<sub>[0:55](https://nishal21.github.io/nishal21/player/?song=visitor&t=55)</sub>  
 
 ## Outro
 
 Leave yours and the song gets one beat longer  
-<sub>[0:49](https://nishal21.github.io/nishal21/player/?song=visitor&t=49)</sub>  
+<sub>[1:04](https://nishal21.github.io/nishal21/player/?song=visitor&t=64)</sub>  
 
 ## Credits
 
