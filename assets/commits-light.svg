@@ -4,25 +4,25 @@
 
 <style>@keyframes b{50%{opacity:0}}.cur{animation:b 1.1s steps(1) infinite}</style>
 <text x="25" y="35" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="18" font-weight="600" fill="#2f80ed">Recent commits</text>
-<text x="470" y="34" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" fill="#57606a">updated Jan 1, 05:30 IST</text>
-<text x="25" y="58" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 00:45</text>
-<text x="104.2" y="58" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">upi-Down</text>
-<text x="209.8" y="58" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">add offline mode, bank alerts, android…</text>
-<text x="25" y="74.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 00:45</text>
-<text x="104.2" y="74.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">upi-Down</text>
-<text x="209.8" y="74.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">fix native hydration and low contrast…</text>
-<text x="25" y="91.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 00:17</text>
-<text x="104.2" y="91.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">firstpr</text>
-<text x="209.8" y="91.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">make sure footer year refreshes in the…</text>
-<text x="25" y="107.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 00:11</text>
-<text x="104.2" y="107.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">firstpr</text>
-<text x="209.8" y="107.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">make copyright year update automatical…</text>
-<text x="25" y="124.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">12-31 08:49</text>
-<text x="104.2" y="124.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">nekodroid-docs</text>
-<text x="209.8" y="124.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">fix duplicate homepage title and local…</text>
-<text x="25" y="140.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">12-15 13:31</text>
+<text x="470" y="34" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif" font-size="11" fill="#57606a">updated Jan 2, 05:28 IST</text>
+<text x="25" y="58" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 14:51</text>
+<text x="104.2" y="58" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">firstpr</text>
+<text x="209.8" y="58" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">add structured data for google</text>
+<text x="25" y="74.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 14:51</text>
+<text x="104.2" y="74.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">nekodroid-docs</text>
+<text x="209.8" y="74.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">add structured data for google</text>
+<text x="25" y="91.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 14:51</text>
+<text x="104.2" y="91.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">upi-Down</text>
+<text x="209.8" y="91.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">add structured data for google</text>
+<text x="25" y="107.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 12:09</text>
+<text x="104.2" y="107.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">upi-Down</text>
+<text x="209.8" y="107.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">add terms page</text>
+<text x="25" y="124.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">01-01 00:17</text>
+<text x="104.2" y="124.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">firstpr</text>
+<text x="209.8" y="124.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">make sure footer year refreshes in the…</text>
+<text x="25" y="140.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">12-31 08:49</text>
 <text x="104.2" y="140.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">nekodroid-docs</text>
-<text x="209.8" y="140.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">Merge pull request #11 from nishal21/a…</text>
+<text x="209.8" y="140.5" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">fix duplicate homepage title and local…</text>
 <text x="25" y="157.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#57606a">12-07 23:24</text>
 <text x="104.2" y="157.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#4c71f2">NekoDroid</text>
 <text x="209.8" y="157.0" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#434d58">some apps opening, will expandddd</text>
